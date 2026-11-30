@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libkpimidentities5\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-12 21:03+0000\n"
+"POT-Creation-Date: 2026-11-29 11:24+0000\n"
 "PO-Revision-Date: 2017-09-28 18:00+0200\n"
 "Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -244,149 +244,109 @@ msgid "Signature text"
 msgstr "Добави &текст потписа из:"
 
 # >> @option:check
-#: widgets/signatureconfigurator.cpp:107
-#, fuzzy, kde-format
-#| msgid "&Enable signature"
-msgctxt "@option:check"
-msgid "&Enable signature"
-msgstr "&Укључи потпис"
+#, fuzzy
+#~| msgid "&Enable signature"
+#~ msgctxt "@option:check"
+#~ msgid "&Enable signature"
+#~ msgstr "&Укључи потпис"
 
-#: widgets/signatureconfigurator.cpp:109
-#, kde-format
-msgid ""
-"Check this box if you want KMail to append a signature to mails written with "
-"this identity."
-msgstr ""
-"Попуните ако желите да К‑пошта додаје потпис порукама писаним под овим "
-"идентитетом."
+#~ msgid ""
+#~ "Check this box if you want KMail to append a signature to mails written "
+#~ "with this identity."
+#~ msgstr ""
+#~ "Попуните ако желите да К‑пошта додаје потпис порукама писаним под овим "
+#~ "идентитетом."
 
-#: widgets/signatureconfigurator.cpp:118
-#, kde-format
-msgid "Click on the widgets below to obtain help on the input methods."
-msgstr "Помоћ за методе уноса можете добити кликтањем на доње виџете."
+#~ msgid "Click on the widgets below to obtain help on the input methods."
+#~ msgstr "Помоћ за методе уноса можете добити кликтањем на доње виџете."
 
 # >> @item:inlistbox ...
-#: widgets/signatureconfigurator.cpp:120
-#, kde-format
-msgctxt "continuation of \"obtain signature text from\""
-msgid "Input Field Below"
-msgstr "поља испод"
+#~ msgctxt "continuation of \"obtain signature text from\""
+#~ msgid "Input Field Below"
+#~ msgstr "поља испод"
 
 # >> @item:inlistbox ...
-#: widgets/signatureconfigurator.cpp:121
-#, kde-format
-msgctxt "continuation of \"obtain signature text from\""
-msgid "File"
-msgstr "фајла"
+#~ msgctxt "continuation of \"obtain signature text from\""
+#~ msgid "File"
+#~ msgstr "фајла"
 
 # >> @item:inlistbox ...
-#: widgets/signatureconfigurator.cpp:122
-#, kde-format
-msgctxt "continuation of \"obtain signature text from\""
-msgid "Output of Command"
-msgstr "излаза наредбе"
+#~ msgctxt "continuation of \"obtain signature text from\""
+#~ msgid "Output of Command"
+#~ msgstr "излаза наредбе"
 
-#: widgets/signatureconfigurator.cpp:123
-#, fuzzy, kde-format
-#| msgid "Obtain signature &text from:"
-msgctxt "@label:textbox"
-msgid "Obtain signature &text from:"
-msgstr "Добави &текст потписа из:"
+#, fuzzy
+#~| msgid "Obtain signature &text from:"
+#~ msgctxt "@label:textbox"
+#~ msgid "Obtain signature &text from:"
+#~ msgstr "Добави &текст потписа из:"
 
-#: widgets/signatureconfigurator.cpp:163
-#, kde-format
-msgid "Use this field to enter an arbitrary static signature."
-msgstr "Унесите произвољан статични потпис."
+#~ msgid "Use this field to enter an arbitrary static signature."
+#~ msgstr "Унесите произвољан статични потпис."
 
 # >> @option:check
-#: widgets/signatureconfigurator.cpp:203
-#, fuzzy, kde-format
-#| msgid "&Use HTML"
-msgctxt "@option:check"
-msgid "&Use HTML"
-msgstr "&Користи ХТМЛ"
+#, fuzzy
+#~| msgid "&Use HTML"
+#~ msgctxt "@option:check"
+#~ msgid "&Use HTML"
+#~ msgstr "&Користи ХТМЛ"
 
-#: widgets/signatureconfigurator.cpp:219
-#, kde-format
-msgid "Text File (*.txt)"
-msgstr ""
+#~ msgid ""
+#~ "Use this requester to specify a text file that contains your signature. "
+#~ "It will be read every time you create a new mail or append a new "
+#~ "signature."
+#~ msgstr ""
+#~ "Овим упитником задајете текстуални фајл који садржи потпис. Читаће се кад "
+#~ "год пишете нову поруку или додајете нов потпис."
 
-#: widgets/signatureconfigurator.cpp:221
-#, kde-format
-msgid ""
-"Use this requester to specify a text file that contains your signature. It "
-"will be read every time you create a new mail or append a new signature."
-msgstr ""
-"Овим упитником задајете текстуални фајл који садржи потпис. Читаће се кад "
-"год пишете нову поруку или додајете нов потпис."
+#, fuzzy
+#~| msgid "S&pecify file:"
+#~ msgctxt "@label:textbox"
+#~ msgid "S&pecify file:"
+#~ msgstr "&Одреди фајл:"
 
-#: widgets/signatureconfigurator.cpp:224
-#, fuzzy, kde-format
-#| msgid "S&pecify file:"
-msgctxt "@label:textbox"
-msgid "S&pecify file:"
-msgstr "&Одреди фајл:"
+#, fuzzy
+#~| msgid "Edit &File"
+#~ msgctxt "@action:button"
+#~ msgid "Edit &File"
+#~ msgstr "&Уреди фајл"
 
-#: widgets/signatureconfigurator.cpp:231
-#, fuzzy, kde-format
-#| msgid "Edit &File"
-msgctxt "@action:button"
-msgid "Edit &File"
-msgstr "&Уреди фајл"
+#~ msgid "Opens the specified file in a text editor."
+#~ msgstr "Отвара задати фајл уређивачем текста."
 
-#: widgets/signatureconfigurator.cpp:232
-#, kde-format
-msgid "Opens the specified file in a text editor."
-msgstr "Отвара задати фајл уређивачем текста."
+#, fuzzy
+#~| msgid ""
+#~| "You can add an arbitrary command here, either with or without path "
+#~| "depending on whether or not the command is in your Path. For every new "
+#~| "mail, KMail will execute the command and use what it outputs (to "
+#~| "standard output) as a signature. Usual commands for use with this "
+#~| "mechanism are \"fortune\" or \"ksig -random\"."
+#~ msgid ""
+#~ "You can add an arbitrary command here, either with or without path "
+#~ "depending on whether or not the command is in your Path. For every new "
+#~ "mail, KMail will execute the command and use what it outputs (to standard "
+#~ "output) as a signature. Usual commands for use with this mechanism are "
+#~ "\"fortune\" or \"ksig -random\". (Be careful, script needs a shebang "
+#~ "line)."
+#~ msgstr ""
+#~ "<html>Упишите произвољну наредбу, са или без апсолутне путање у "
+#~ "зависности од тога да ли је наредба већ у путањи. За сваку нову поруку, "
+#~ "К‑пошта ће извршити наредбу и употребити њен стандардни излаз као потпис. "
+#~ "Уобичајене наредбе за ову намјену су <tt>fortune</tt> или <tt>ksig -"
+#~ "random</tt>.</html>"
 
-#: widgets/signatureconfigurator.cpp:252
-#, fuzzy, kde-format
-#| msgid ""
-#| "You can add an arbitrary command here, either with or without path "
-#| "depending on whether or not the command is in your Path. For every new "
-#| "mail, KMail will execute the command and use what it outputs (to standard "
-#| "output) as a signature. Usual commands for use with this mechanism are "
-#| "\"fortune\" or \"ksig -random\"."
-msgid ""
-"You can add an arbitrary command here, either with or without path depending "
-"on whether or not the command is in your Path. For every new mail, KMail "
-"will execute the command and use what it outputs (to standard output) as a "
-"signature. Usual commands for use with this mechanism are \"fortune\" or "
-"\"ksig -random\". (Be careful, script needs a shebang line)."
-msgstr ""
-"<html>Упишите произвољну наредбу, са или без апсолутне путање у зависности "
-"од тога да ли је наредба већ у путањи. За сваку нову поруку, К‑пошта ће "
-"извршити наредбу и употребити њен стандардни излаз као потпис. Уобичајене "
-"наредбе за ову намјену су <tt>fortune</tt> или <tt>ksig -random</tt>.</html>"
-
-#: widgets/signatureconfigurator.cpp:258
-#, fuzzy, kde-format
-#| msgid "S&pecify command:"
-msgctxt "@label:textbox"
-msgid "S&pecify command:"
-msgstr "&Одреди наредбу:"
-
-#: widgets/signatureconfigurator.cpp:418
-#, kde-format
-msgid "This text file size exceeds 1kb."
-msgstr ""
-
-#: widgets/signatureconfigurator.cpp:418
-#, kde-format
-msgctxt "@title:window"
-msgid "Text File Size"
-msgstr ""
+#, fuzzy
+#~| msgid "S&pecify command:"
+#~ msgctxt "@label:textbox"
+#~ msgid "S&pecify command:"
+#~ msgstr "&Одреди наредбу:"
 
 # >> @option:check
-#: widgets/signatureconfigurator.cpp:438
-#, kde-format
-msgid "&Use HTML"
-msgstr "&Користи ХТМЛ"
+#~ msgid "&Use HTML"
+#~ msgstr "&Користи ХТМЛ"
 
-#: widgets/signatureconfigurator.cpp:448
-#, kde-format
-msgid "&Use HTML (disabling removes formatting)"
-msgstr "&Користи ХТМЛ (иначе уклања форматирање)"
+#~ msgid "&Use HTML (disabling removes formatting)"
+#~ msgstr "&Користи ХТМЛ (иначе уклања форматирање)"
 
 # >> @item Unnamed identity
 #, fuzzy

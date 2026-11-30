@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libkpimidentities\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-12 21:03+0000\n"
+"POT-Creation-Date: 2026-11-29 11:24+0000\n"
 "PO-Revision-Date: 2026-11-07 10:07+0100\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: fr\n"
@@ -240,137 +240,99 @@ msgctxt "@label:textbox"
 msgid "Signature text"
 msgstr "Texte de signature"
 
-#: widgets/signatureconfigurator.cpp:107
-#, kde-format
-msgctxt "@option:check"
-msgid "&Enable signature"
-msgstr "Activ&er la signature"
+#~ msgctxt "@option:check"
+#~ msgid "&Enable signature"
+#~ msgstr "Activ&er la signature"
 
-#: widgets/signatureconfigurator.cpp:109
-#, kde-format
-msgid ""
-"Check this box if you want KMail to append a signature to mails written with "
-"this identity."
-msgstr ""
-"Cochez cette case si vous voulez que KMail ajoute une signature à la fin des "
-"messages écrits sous cette identité."
+#~ msgid ""
+#~ "Check this box if you want KMail to append a signature to mails written "
+#~ "with this identity."
+#~ msgstr ""
+#~ "Cochez cette case si vous voulez que KMail ajoute une signature à la fin "
+#~ "des messages écrits sous cette identité."
 
-#: widgets/signatureconfigurator.cpp:118
-#, kde-format
-msgid "Click on the widgets below to obtain help on the input methods."
-msgstr ""
-"Cliquez sur les composants graphiques ci-dessous pour obtenir de l'aide sur "
-"les méthodes de saisie."
+#~ msgid "Click on the widgets below to obtain help on the input methods."
+#~ msgstr ""
+#~ "Cliquez sur les composants graphiques ci-dessous pour obtenir de l'aide "
+#~ "sur les méthodes de saisie."
 
-#: widgets/signatureconfigurator.cpp:120
-#, kde-format
-msgctxt "continuation of \"obtain signature text from\""
-msgid "Input Field Below"
-msgstr "Champ de saisie ci-dessous"
+#~ msgctxt "continuation of \"obtain signature text from\""
+#~ msgid "Input Field Below"
+#~ msgstr "Champ de saisie ci-dessous"
 
-#: widgets/signatureconfigurator.cpp:121
-#, kde-format
-msgctxt "continuation of \"obtain signature text from\""
-msgid "File"
-msgstr "Fichier"
+#~ msgctxt "continuation of \"obtain signature text from\""
+#~ msgid "File"
+#~ msgstr "Fichier"
 
-#: widgets/signatureconfigurator.cpp:122
-#, kde-format
-msgctxt "continuation of \"obtain signature text from\""
-msgid "Output of Command"
-msgstr "Sortie d'une commande"
+#~ msgctxt "continuation of \"obtain signature text from\""
+#~ msgid "Output of Command"
+#~ msgstr "Sortie d'une commande"
 
-#: widgets/signatureconfigurator.cpp:123
-#, kde-format
-msgctxt "@label:textbox"
-msgid "Obtain signature &text from:"
-msgstr "Obtenir le &texte de signature à partir de :"
+#~ msgctxt "@label:textbox"
+#~ msgid "Obtain signature &text from:"
+#~ msgstr "Obtenir le &texte de signature à partir de :"
 
-#: widgets/signatureconfigurator.cpp:163
-#, kde-format
-msgid "Use this field to enter an arbitrary static signature."
-msgstr "Utilisez ce champ pour saisir une signature statique arbitraire."
+#~ msgid "Use this field to enter an arbitrary static signature."
+#~ msgstr "Utilisez ce champ pour saisir une signature statique arbitraire."
 
-#: widgets/signatureconfigurator.cpp:203
-#, kde-format
-msgctxt "@option:check"
-msgid "&Use HTML"
-msgstr "&Utiliser le format « HTML »"
+#~ msgctxt "@option:check"
+#~ msgid "&Use HTML"
+#~ msgstr "&Utiliser le format « HTML »"
 
-#: widgets/signatureconfigurator.cpp:219
-#, kde-format
-msgid "Text File (*.txt)"
-msgstr "Fichier texte (*.txt) "
+#~ msgid "Text File (*.txt)"
+#~ msgstr "Fichier texte (*.txt) "
 
-#: widgets/signatureconfigurator.cpp:221
-#, kde-format
-msgid ""
-"Use this requester to specify a text file that contains your signature. It "
-"will be read every time you create a new mail or append a new signature."
-msgstr ""
-"Utilisez ce champ pour spécifier le fichier texte contenant votre signature. "
-"Il sera lu à chaque fois que vous créerez un nouveau message ou que vous "
-"ajouterez une nouvelle signature."
+#~ msgid ""
+#~ "Use this requester to specify a text file that contains your signature. "
+#~ "It will be read every time you create a new mail or append a new "
+#~ "signature."
+#~ msgstr ""
+#~ "Utilisez ce champ pour spécifier le fichier texte contenant votre "
+#~ "signature. Il sera lu à chaque fois que vous créerez un nouveau message "
+#~ "ou que vous ajouterez une nouvelle signature."
 
-#: widgets/signatureconfigurator.cpp:224
-#, kde-format
-msgctxt "@label:textbox"
-msgid "S&pecify file:"
-msgstr "S&pécifier un fichier :"
+#~ msgctxt "@label:textbox"
+#~ msgid "S&pecify file:"
+#~ msgstr "S&pécifier un fichier :"
 
-#: widgets/signatureconfigurator.cpp:231
-#, kde-format
-msgctxt "@action:button"
-msgid "Edit &File"
-msgstr "Modifier le &fichier"
+#~ msgctxt "@action:button"
+#~ msgid "Edit &File"
+#~ msgstr "Modifier le &fichier"
 
-#: widgets/signatureconfigurator.cpp:232
-#, kde-format
-msgid "Opens the specified file in a text editor."
-msgstr "Ouvre le fichier spécifié dans un éditeur de texte."
+#~ msgid "Opens the specified file in a text editor."
+#~ msgstr "Ouvre le fichier spécifié dans un éditeur de texte."
 
-#: widgets/signatureconfigurator.cpp:252
-#, kde-format
-msgid ""
-"You can add an arbitrary command here, either with or without path depending "
-"on whether or not the command is in your Path. For every new mail, KMail "
-"will execute the command and use what it outputs (to standard output) as a "
-"signature. Usual commands for use with this mechanism are \"fortune\" or "
-"\"ksig -random\". (Be careful, script needs a shebang line)."
-msgstr ""
-"Vous pouvez ajouter ici une commande, en incluant ou non son emplacement "
-"complet selon qu'il se trouve ou non dans votre variable d'environnement "
-"« PATH ». Pour chaque nouveau message, KMail exécutera la commande et "
-"utilisera les messages de la sortie standard comme signature. Les commandes "
-"habituellement utilisées sont « fortune » et « ksig -random ». (Attention, "
-"le script doit comporter une ligne avec un shebang (« #!»)"
+#~ msgid ""
+#~ "You can add an arbitrary command here, either with or without path "
+#~ "depending on whether or not the command is in your Path. For every new "
+#~ "mail, KMail will execute the command and use what it outputs (to standard "
+#~ "output) as a signature. Usual commands for use with this mechanism are "
+#~ "\"fortune\" or \"ksig -random\". (Be careful, script needs a shebang "
+#~ "line)."
+#~ msgstr ""
+#~ "Vous pouvez ajouter ici une commande, en incluant ou non son emplacement "
+#~ "complet selon qu'il se trouve ou non dans votre variable d'environnement "
+#~ "« PATH ». Pour chaque nouveau message, KMail exécutera la commande et "
+#~ "utilisera les messages de la sortie standard comme signature. Les "
+#~ "commandes habituellement utilisées sont « fortune » et « ksig -random ». "
+#~ "(Attention, le script doit comporter une ligne avec un shebang (« #!»)"
 
-#: widgets/signatureconfigurator.cpp:258
-#, kde-format
-msgctxt "@label:textbox"
-msgid "S&pecify command:"
-msgstr "S&pécifiez une commande :"
+#~ msgctxt "@label:textbox"
+#~ msgid "S&pecify command:"
+#~ msgstr "S&pécifiez une commande :"
 
-#: widgets/signatureconfigurator.cpp:418
-#, kde-format
-msgid "This text file size exceeds 1kb."
-msgstr "La taille de ce fichier texte excède 1 Ko."
+#~ msgid "This text file size exceeds 1kb."
+#~ msgstr "La taille de ce fichier texte excède 1 Ko."
 
-#: widgets/signatureconfigurator.cpp:418
-#, kde-format
-msgctxt "@title:window"
-msgid "Text File Size"
-msgstr "Taille du fichier de texte"
+#~ msgctxt "@title:window"
+#~ msgid "Text File Size"
+#~ msgstr "Taille du fichier de texte"
 
-#: widgets/signatureconfigurator.cpp:438
-#, kde-format
-msgid "&Use HTML"
-msgstr "&Utiliser le HTML"
+#~ msgid "&Use HTML"
+#~ msgstr "&Utiliser le HTML"
 
-#: widgets/signatureconfigurator.cpp:448
-#, kde-format
-msgid "&Use HTML (disabling removes formatting)"
-msgstr "&Utiliser le HTML (une non-sélection supprime le formatage)"
+#~ msgid "&Use HTML (disabling removes formatting)"
+#~ msgstr "&Utiliser le HTML (une non-sélection supprime le formatage)"
 
 #~ msgid "Add..."
 #~ msgstr "Ajouter..."

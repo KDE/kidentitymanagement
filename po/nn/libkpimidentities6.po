@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libkpimidentities\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-12 21:03+0000\n"
+"POT-Creation-Date: 2026-11-29 11:24+0000\n"
 "PO-Revision-Date: 2026-11-12 21:36+0100\n"
 "Last-Translator: Karl Ove Hufthammer <karl@huftis.org>\n"
 "Language-Team: Norwegian Nynorsk <l10n-no@nuug.no>\n"
@@ -232,131 +232,94 @@ msgctxt "@label:textbox"
 msgid "Signature text"
 msgstr "Signaturtekst"
 
-#: widgets/signatureconfigurator.cpp:107
-#, kde-format
-msgctxt "@option:check"
-msgid "&Enable signature"
-msgstr "Bruk &signatur"
+#~ msgctxt "@option:check"
+#~ msgid "&Enable signature"
+#~ msgstr "Bruk &signatur"
 
-#: widgets/signatureconfigurator.cpp:109
-#, kde-format
-msgid ""
-"Check this box if you want KMail to append a signature to mails written with "
-"this identity."
-msgstr ""
-"Kryss av her dersom du vil at KMail skal leggja til ein signatur i e-postar "
-"som vert skrivne frå denne kontoen."
+#~ msgid ""
+#~ "Check this box if you want KMail to append a signature to mails written "
+#~ "with this identity."
+#~ msgstr ""
+#~ "Kryss av her dersom du vil at KMail skal leggja til ein signatur i e-"
+#~ "postar som vert skrivne frå denne kontoen."
 
-#: widgets/signatureconfigurator.cpp:118
-#, kde-format
-msgid "Click on the widgets below to obtain help on the input methods."
-msgstr "Trykk på elementa under for å få hjelp om dei ulike skrivemetodane."
+#~ msgid "Click on the widgets below to obtain help on the input methods."
+#~ msgstr "Trykk på elementa under for å få hjelp om dei ulike skrivemetodane."
 
-#: widgets/signatureconfigurator.cpp:120
-#, kde-format
-msgctxt "continuation of \"obtain signature text from\""
-msgid "Input Field Below"
-msgstr "Tekstfeltet nedanfor"
+#~ msgctxt "continuation of \"obtain signature text from\""
+#~ msgid "Input Field Below"
+#~ msgstr "Tekstfeltet nedanfor"
 
-#: widgets/signatureconfigurator.cpp:121
-#, kde-format
-msgctxt "continuation of \"obtain signature text from\""
-msgid "File"
-msgstr "Fil"
+#~ msgctxt "continuation of \"obtain signature text from\""
+#~ msgid "File"
+#~ msgstr "Fil"
 
-#: widgets/signatureconfigurator.cpp:122
-#, kde-format
-msgctxt "continuation of \"obtain signature text from\""
-msgid "Output of Command"
-msgstr "Utdata frå ein kommando"
+#~ msgctxt "continuation of \"obtain signature text from\""
+#~ msgid "Output of Command"
+#~ msgstr "Utdata frå ein kommando"
 
-#: widgets/signatureconfigurator.cpp:123
-#, kde-format
-msgctxt "@label:textbox"
-msgid "Obtain signature &text from:"
-msgstr "Hent signaturteksten &frå:"
+#~ msgctxt "@label:textbox"
+#~ msgid "Obtain signature &text from:"
+#~ msgstr "Hent signaturteksten &frå:"
 
-#: widgets/signatureconfigurator.cpp:163
-#, kde-format
-msgid "Use this field to enter an arbitrary static signature."
-msgstr "Bruk dette feltet til å skriva inn ein statisk signatur."
+#~ msgid "Use this field to enter an arbitrary static signature."
+#~ msgstr "Bruk dette feltet til å skriva inn ein statisk signatur."
 
-#: widgets/signatureconfigurator.cpp:203
-#, kde-format
-msgctxt "@option:check"
-msgid "&Use HTML"
-msgstr "Bruk &HTML"
+#~ msgctxt "@option:check"
+#~ msgid "&Use HTML"
+#~ msgstr "Bruk &HTML"
 
-#: widgets/signatureconfigurator.cpp:219
-#, kde-format
-msgid "Text File (*.txt)"
-msgstr "Tekstfiler (*.txt)"
+#~ msgid "Text File (*.txt)"
+#~ msgstr "Tekstfiler (*.txt)"
 
-#: widgets/signatureconfigurator.cpp:221
-#, kde-format
-msgid ""
-"Use this requester to specify a text file that contains your signature. It "
-"will be read every time you create a new mail or append a new signature."
-msgstr ""
-"Bruk denne boksen til oppgje ei tekstfil som inneheld signaturen din. Ho vil "
-"bli lesen kvar gong du skriv ein ny e-post eller legg til ein ny signatur."
+#~ msgid ""
+#~ "Use this requester to specify a text file that contains your signature. "
+#~ "It will be read every time you create a new mail or append a new "
+#~ "signature."
+#~ msgstr ""
+#~ "Bruk denne boksen til oppgje ei tekstfil som inneheld signaturen din. Ho "
+#~ "vil bli lesen kvar gong du skriv ein ny e-post eller legg til ein ny "
+#~ "signatur."
 
-#: widgets/signatureconfigurator.cpp:224
-#, kde-format
-msgctxt "@label:textbox"
-msgid "S&pecify file:"
-msgstr "&Oppgje fil:"
+#~ msgctxt "@label:textbox"
+#~ msgid "S&pecify file:"
+#~ msgstr "&Oppgje fil:"
 
-#: widgets/signatureconfigurator.cpp:231
-#, kde-format
-msgctxt "@action:button"
-msgid "Edit &File"
-msgstr "Rediger &fila"
+#~ msgctxt "@action:button"
+#~ msgid "Edit &File"
+#~ msgstr "Rediger &fila"
 
-#: widgets/signatureconfigurator.cpp:232
-#, kde-format
-msgid "Opens the specified file in a text editor."
-msgstr "Opnar den valde fila i eit tekstredigeringsprogram."
+#~ msgid "Opens the specified file in a text editor."
+#~ msgstr "Opnar den valde fila i eit tekstredigeringsprogram."
 
-#: widgets/signatureconfigurator.cpp:252
-#, kde-format
-msgid ""
-"You can add an arbitrary command here, either with or without path depending "
-"on whether or not the command is in your Path. For every new mail, KMail "
-"will execute the command and use what it outputs (to standard output) as a "
-"signature. Usual commands for use with this mechanism are \"fortune\" or "
-"\"ksig -random\". (Be careful, script needs a shebang line)."
-msgstr ""
-"Du kan setja inn ein vilkårleg kommando her, anten med eller utan sti "
-"avhengig om kommandoen ligg i søkjestien. For kvar ny e-post, vil KMail "
-"køyra kommandoen og bruka utdataa som ein signatur. Vanlege kommandoar med "
-"slike mekanismar er «fortune» eller «ksig -random». (Hugs at skript treng "
-"ein «#!»-linje.)"
+#~ msgid ""
+#~ "You can add an arbitrary command here, either with or without path "
+#~ "depending on whether or not the command is in your Path. For every new "
+#~ "mail, KMail will execute the command and use what it outputs (to standard "
+#~ "output) as a signature. Usual commands for use with this mechanism are "
+#~ "\"fortune\" or \"ksig -random\". (Be careful, script needs a shebang "
+#~ "line)."
+#~ msgstr ""
+#~ "Du kan setja inn ein vilkårleg kommando her, anten med eller utan sti "
+#~ "avhengig om kommandoen ligg i søkjestien. For kvar ny e-post, vil KMail "
+#~ "køyra kommandoen og bruka utdataa som ein signatur. Vanlege kommandoar "
+#~ "med slike mekanismar er «fortune» eller «ksig -random». (Hugs at skript "
+#~ "treng ein «#!»-linje.)"
 
-#: widgets/signatureconfigurator.cpp:258
-#, kde-format
-msgctxt "@label:textbox"
-msgid "S&pecify command:"
-msgstr "&Oppgje kommando:"
+#~ msgctxt "@label:textbox"
+#~ msgid "S&pecify command:"
+#~ msgstr "&Oppgje kommando:"
 
 # Har sjekka at det er snakk om 1000 byte.
-#: widgets/signatureconfigurator.cpp:418
-#, kde-format
-msgid "This text file size exceeds 1kb."
-msgstr "Tekstfila er større enn 1 kb."
+#~ msgid "This text file size exceeds 1kb."
+#~ msgstr "Tekstfila er større enn 1 kb."
 
-#: widgets/signatureconfigurator.cpp:418
-#, kde-format
-msgctxt "@title:window"
-msgid "Text File Size"
-msgstr "Storleik på tekstfil"
+#~ msgctxt "@title:window"
+#~ msgid "Text File Size"
+#~ msgstr "Storleik på tekstfil"
 
-#: widgets/signatureconfigurator.cpp:438
-#, kde-format
-msgid "&Use HTML"
-msgstr "Bruk &HTML"
+#~ msgid "&Use HTML"
+#~ msgstr "Bruk &HTML"
 
-#: widgets/signatureconfigurator.cpp:448
-#, kde-format
-msgid "&Use HTML (disabling removes formatting)"
-msgstr "Bruk &HTML (formateringa vert fjerna dersom slått av)"
+#~ msgid "&Use HTML (disabling removes formatting)"
+#~ msgstr "Bruk &HTML (formateringa vert fjerna dersom slått av)"
