@@ -134,7 +134,11 @@ if(BUILD_TESTING)
     add_subdirectory(tests)
     add_subdirectory(autotests)
 endif()
-ecm_generate_qdoc(KPim6IdentityManagementWidgets identitymanagementwidgets.qdocconf)
+ecm_generate_qdoc(KPim6IdentityManagementWidgets identitymanagementwidgets.qdocconf
+    HEADERS
+        ${KIdentityManagementWidgets_HEADERS}
+        identitymanagementwidgets_qdocmoduleheader.h
+)
 
 ecm_add_installed_library_check(KPim6IdentityManagementWidgets
     PACKAGE_NAME "KPim6IdentityManagementWidgets"

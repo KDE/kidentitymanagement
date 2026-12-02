@@ -181,7 +181,11 @@ configure_package_config_file(
     "${CMAKE_CURRENT_BINARY_DIR}/KPim6IdentityManagementQuickConfig.cmake"
     INSTALL_DESTINATION ${CMAKECONFIG_INSTALL_DIR}
 )
-ecm_generate_qdoc(KPim6IdentityManagementQuick identitymanagementquick.qdocconf)
+ecm_generate_qdoc(KPim6IdentityManagementQuick identitymanagementquick.qdocconf
+    HEADERS
+        ${KIdentityManagementQuick_HEADERS}
+        identitymanagementquick_qdocmoduleheader.h
+)
 
 if(BUILD_TESTING)
     add_subdirectory(autotests)
