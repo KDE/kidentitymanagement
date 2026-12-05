@@ -11,6 +11,7 @@
 
 #include <KConfig>
 #include <KConfigGroup>
+#include <kconfig_version.h>
 
 #include <QDataStream>
 #include <QMimeData>
@@ -284,7 +285,11 @@ void IdentityTester::test_migration()
         QVERIFY(config.isConfigWritable(true));
         KConfigGroup cg(&config, u"test"_s);
         identity.writeConfig(cg);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+        config.syncNow();
+#else
         config.sync();
+#endif
     }
     { // Generate a config that triggers the migration code
         KConfig config(u"test_old"_s);
@@ -294,7 +299,11 @@ void IdentityTester::test_migration()
         cg.deleteEntry(s_encryptionOverride);
         cg.deleteEntry(s_warnnotencrypt);
         cg.deleteEntry(s_warnnotsign);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+        config.syncNow();
+#else
         config.sync();
+#endif
     }
     { // The migration is not triggered
         KConfig config(u"test"_s);

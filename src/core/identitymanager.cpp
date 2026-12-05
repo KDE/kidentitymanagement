@@ -13,6 +13,7 @@ using namespace Qt::Literals::StringLiterals;
 #include "identity.h" // for IdentityList::{export,import}Data
 
 #include <KEmailAddress> // for static helper functions
+#include <kconfig_version.h>
 
 #include "kidentitymanagementcore_debug.h"
 #include <KConfig>
@@ -99,7 +100,11 @@ void IdentityManagerPrivate::writeConfig() const
             es.setSetting(KEMailSettings::ReplyToAddress, (*it).replyToAddr());
         }
     }
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    mConfig->syncNow();
+#else
     mConfig->sync();
+#endif
 }
 
 void IdentityManagerPrivate::readConfig(KConfig *config)
@@ -307,7 +312,11 @@ IdentityManager::IdentityManager(bool readonly, QObject *parent, const char *nam
                     it->setPgpAutoSign(pgpAutoSign);
                 }
                 composerGroup.deleteEntry(u"pgp-auto-sign"_s);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+                composerGroup.syncNow();
+#else
                 composerGroup.sync();
+#endif
                 needCommit = true;
             }
         }
@@ -323,7 +332,11 @@ IdentityManager::IdentityManager(bool readonly, QObject *parent, const char *nam
                     it->setDefaultDomainName(defaultDomain);
                 }
                 generalGroup.deleteEntry(u"Default domain"_s);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+                generalGroup.syncNow();
+#else
                 generalGroup.sync();
+#endif
                 needCommit = true;
             }
         }
