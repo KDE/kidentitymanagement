@@ -1,0 +1,322 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: libkpimidentities6\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-05 18:49+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: core/identitymanager.cpp:165
+#, kde-format
+msgctxt "use default address from control center"
+msgid "Default"
+msgstr "Standart"
+
+#: core/identitymanager.cpp:190
+#, kde-format
+msgctxt "Default name for new email accounts/identities."
+msgid "Unnamed"
+msgstr "Nomsiz"
+
+#: core/identitymanager.cpp:369
+#, kde-format
+msgctxt ""
+"%1: name; %2: number appended to it to make it unique among a list of names"
+msgid "%1 #%2"
+msgstr "%1 #%2"
+
+#: core/identitymanager.cpp:583
+#, kde-format
+msgid "Unnamed"
+msgstr "Nomsiz"
+
+#: core/identitymodel.cpp:44
+#, kde-format
+msgctxt "Separator between identity name and email address"
+msgid " - "
+msgstr " - "
+
+#: core/identitytreemodel.cpp:99
+#, kde-format
+msgctxt "Default identity"
+msgid " (default)"
+msgstr " (andoza)"
+
+#: core/identitytreemodel.cpp:140
+#, kde-format
+msgid "Identity Name"
+msgstr "Şaxsiyat nomi"
+
+#: core/identitytreemodel.cpp:143
+#, kde-format
+msgid "Email Address"
+msgstr "E-poçta manzili"
+
+#: core/signature.cpp:166
+#, kde-format
+msgid "<qt>Failed to execute signature script<p><b>%1</b>:</p><p>%2</p></qt>"
+msgstr "<qt>Imzo skriptini bajarib bölmadi<p><b>%1</b>:</p><p>%2</p></qt>"
+
+#: quick/qml/BasicIdentityEditorCard.qml:28
+#, kde-format
+msgid "Identity"
+msgstr "Şaxsiyat"
+
+#: quick/qml/BasicIdentityEditorCard.qml:39
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Identity Name"
+msgstr "Şaxsiyat nomi"
+
+#: quick/qml/BasicIdentityEditorCard.qml:48
+#, kde-format
+msgid "Your name"
+msgstr "Ismingiz"
+
+#: quick/qml/BasicIdentityEditorCard.qml:58
+#, kde-format
+msgid "Email address"
+msgstr "E-poçta manzili"
+
+#: quick/qml/BasicIdentityEditorCard.qml:66
+#, kde-format
+msgid "E-mail aliases"
+msgstr "E-poçta taxalluslari"
+
+#: quick/qml/BasicIdentityEditorCard.qml:102
+#, kde-format
+msgid "Remove email alias"
+msgstr "E-poçta taxallusini öçiriş"
+
+#: quick/qml/BasicIdentityEditorCard.qml:122
+#, kde-format
+msgid "user@example.org"
+msgstr "foydalanuvçi@example.org"
+
+#: quick/qml/BasicIdentityEditorCard.qml:131
+#, kde-format
+msgid "Add email alias"
+msgstr "E-poçta taxallusini qöşiş"
+
+#: quick/qml/CryptographyEditorCard.qml:57
+#, kde-format
+msgctxt "@label"
+msgid "OpenPGP key"
+msgstr "OpenPGP kaliti"
+
+#: quick/qml/CryptographyEditorCard.qml:57
+#, kde-format
+msgctxt "@label"
+msgid "OpenPGP signing key"
+msgstr "OpenPGP imzolaş kaliti"
+
+#: quick/qml/CryptographyEditorCard.qml:80
+#, kde-format
+msgctxt "@label"
+msgid "Use same OpenPGP key for encryption and signing"
+msgstr "Şifrlaş va imzolaş uçun bir xil OpenPGP kalitidan foydalaniş"
+
+#: quick/qml/CryptographyEditorCard.qml:103
+#, kde-format
+msgctxt "@label"
+msgid "OpenPGP encryption key"
+msgstr "OpenPGP şifrlaş kaliti"
+
+#: quick/qml/CryptographyEditorCard.qml:120
+#, kde-format
+msgctxt "@label"
+msgid "S/MIME signing key"
+msgstr "S/MIME imzolaş kaliti"
+
+#: quick/qml/CryptographyEditorCard.qml:143
+#, kde-format
+msgctxt "@label"
+msgid "Use same S/MIME key for encryption and signing"
+msgstr "Şifrlaş va imzolaş uçun bir xil S/MIME kalitidan foydalaniş"
+
+#: quick/qml/CryptographyEditorCard.qml:166
+#, kde-format
+msgctxt "@label"
+msgid "S/MIME encryption key"
+msgstr "S/MIME şifrlaş kaliti"
+
+#: quick/qml/IdentityConfigurationForm.qml:53
+#, kde-format
+msgctxt "@title"
+msgid "Edit Identity"
+msgstr "Şaxsiyatni tahrirlaş"
+
+#: quick/qml/IdentityConfigurationForm.qml:59
+#: quick/qml/IdentityConfigurationForm.qml:65
+#: quick/qml/IdentityConfigurationForm.qml:67
+#, kde-format
+msgctxt "@title"
+msgid "Add Identity"
+msgstr "Şaxsiyat qöşiş"
+
+#: quick/qml/IdentityEditorPage.qml:44
+#, kde-format
+msgid "Add Identity"
+msgstr "Şaxsiyat qöşiş"
+
+#: quick/qml/IdentityEditorPage.qml:46
+#, kde-format
+msgid "Edit Identity"
+msgstr "Şaxsiyatni tahrirlaş"
+
+#: quick/qml/IdentityEditorPage.qml:74
+#, kde-format
+msgctxt "@title:group"
+msgid "Cryptography"
+msgstr "Kriptografiya"
+
+#: quick/qml/IdentityEditorPage.qml:83
+#, kde-format
+msgctxt "@title:group"
+msgid "Signature"
+msgstr "Imzo"
+
+#: quick/qml/IdentityEditorPage.qml:104 quick/qml/IdentityEditorPage.qml:133
+#, kde-format
+msgid "Delete"
+msgstr "Öçiriş"
+
+#: quick/qml/IdentityEditorPage.qml:112
+#, kde-format
+msgid "Save"
+msgstr "Saqlaş"
+
+#: quick/qml/IdentityEditorPage.qml:112
+#, kde-format
+msgid "Add"
+msgstr "Qöşiş"
+
+#: quick/qml/IdentityEditorPage.qml:127
+#, kde-format
+msgid "Delete %1"
+msgstr "%1 ni öçiriş"
+
+#: quick/qml/IdentityEditorPage.qml:128
+#, kde-format
+msgid "Are you sure you want to delete this identity?"
+msgstr "Haqiqatan ham uşbu şaxsiyatni öçirmoqçimisiz?"
+
+#: quick/qml/IdentityEditorPage.qml:142
+#, kde-format
+msgid "Cancel"
+msgstr "Bekor qiliş"
+
+#: quick/qml/SignatureEditorCard.qml:19
+#, kde-format
+msgctxt "@option:check"
+msgid "Enable signature"
+msgstr "Imzoni yoqiş"
+
+#: quick/qml/SignatureEditorCard.qml:26
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Signature text"
+msgstr "Imzo matni"
+
+#~ msgctxt "@option:check"
+#~ msgid "&Enable signature"
+#~ msgstr "&Imzoni yoqiş"
+
+#~ msgid ""
+#~ "Check this box if you want KMail to append a signature to mails written "
+#~ "with this identity."
+#~ msgstr ""
+#~ "Agar KMail uşbu şaxsiyat bilan yozilgan xatlarga imzo qöşişini "
+#~ "istasangiz, şu katakçani belgilang."
+
+#~ msgid "Click on the widgets below to obtain help on the input methods."
+#~ msgstr ""
+#~ "Kiritiş usullari böyiça yordam oliş uçun quyidagi vidjetlarni bosing."
+
+#~ msgctxt "continuation of \"obtain signature text from\""
+#~ msgid "Input Field Below"
+#~ msgstr "Quyidagi kiritiş maydoni"
+
+#~ msgctxt "continuation of \"obtain signature text from\""
+#~ msgid "File"
+#~ msgstr "Fayl"
+
+#~ msgctxt "continuation of \"obtain signature text from\""
+#~ msgid "Output of Command"
+#~ msgstr "Buyruq çiqişi"
+
+#~ msgctxt "@label:textbox"
+#~ msgid "Obtain signature &text from:"
+#~ msgstr "Imzo &matnini şu yerdan oliş:"
+
+#~ msgid "Use this field to enter an arbitrary static signature."
+#~ msgstr "Ixtiyoriy doimiy imzoni kiritiş uçun uşbu maydondan foydalaning."
+
+#~ msgctxt "@option:check"
+#~ msgid "&Use HTML"
+#~ msgstr "HTMLʼdan &foydalaniş"
+
+#~ msgid "Text File (*.txt)"
+#~ msgstr "Matn fayli (*.txt)"
+
+#~ msgid ""
+#~ "Use this requester to specify a text file that contains your signature. "
+#~ "It will be read every time you create a new mail or append a new "
+#~ "signature."
+#~ msgstr ""
+#~ "Imzongizni öz içiga olgan matn faylini körsatiş uçun uşbu tanlagiçdan "
+#~ "foydalaning. U har safar yangi xat yaratganingizda yoki yangi imzo "
+#~ "qöşganingizda öqiladi."
+
+#~ msgctxt "@label:textbox"
+#~ msgid "S&pecify file:"
+#~ msgstr "&Faylni körsating:"
+
+#~ msgctxt "@action:button"
+#~ msgid "Edit &File"
+#~ msgstr "&Faylni tahrirlaş"
+
+#~ msgid "Opens the specified file in a text editor."
+#~ msgstr "Körsatilgan faylni matn muharririda oçadi."
+
+#~ msgid ""
+#~ "You can add an arbitrary command here, either with or without path "
+#~ "depending on whether or not the command is in your Path. For every new "
+#~ "mail, KMail will execute the command and use what it outputs (to standard "
+#~ "output) as a signature. Usual commands for use with this mechanism are "
+#~ "\"fortune\" or \"ksig -random\". (Be careful, script needs a shebang "
+#~ "line)."
+#~ msgstr ""
+#~ "Bu yerga ixtiyoriy buyruqni qöşişingiz mumkin (buyruq Pathʼda bölgan-"
+#~ "bölmaganligiga qarab yöl bilan yoki yölsiz). Har bir yangi xat uçun KMail "
+#~ "uşbu buyruqni bajaradi va uning (standart çiqişdagi) natijasini imzo "
+#~ "sifatida işlatadi. Bu mexanizm bilan odatda \"fortune\" yoki \"ksig -"
+#~ "random\" buyruqlari işlatiladi. (Ehtiyot böling, skriptda shebang satri "
+#~ "bölişi kerak)."
+
+#~ msgctxt "@label:textbox"
+#~ msgid "S&pecify command:"
+#~ msgstr "&Buyruqni körsating:"
+
+#~ msgid "This text file size exceeds 1kb."
+#~ msgstr "Bu matn fayli ölçami 1 KB dan oşadi."
+
+#~ msgctxt "@title:window"
+#~ msgid "Text File Size"
+#~ msgstr "Matn fayli ölçami"
+
+#~ msgid "&Use HTML"
+#~ msgstr "HTMLʼdan &foydalaniş"
+
+#~ msgid "&Use HTML (disabling removes formatting)"
+#~ msgstr "HTMLʼdan &foydalaniş (öçiriş formatlaşni olib taşlaydi)"
