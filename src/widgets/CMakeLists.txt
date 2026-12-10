@@ -59,12 +59,8 @@ target_link_libraries(
         KPim6IdentityManagementCore
         Qt::Widgets
     PRIVATE
-        KF6::CoreAddons
-        KF6::Codecs
-        Qt::Network
         KF6::I18n
         KF6::WidgetsAddons
-        KF6::ConfigCore
 )
 
 ########### CMake Config Files ###########
