@@ -35,15 +35,9 @@ bool IdentityTreeSortProxyModel::enablePlasmaActivities() const
 void IdentityTreeSortProxyModel::setEnablePlasmaActivities(bool newEnablePlasmaActivities)
 {
     if (mEnablePlasmaActivities != newEnablePlasmaActivities) {
-#if QT_VERSION >= QT_VERSION_CHECK(6, 10, 0)
         beginFilterChange();
-#endif
         mEnablePlasmaActivities = newEnablePlasmaActivities;
-#if QT_VERSION >= QT_VERSION_CHECK(6, 10, 0)
         endFilterChange(QSortFilterProxyModel::Direction::Rows);
-#else
-        invalidateFilter();
-#endif
     }
 }
 
@@ -58,15 +52,9 @@ void IdentityTreeSortProxyModel::setIdentityActivitiesAbstract(IdentityActivitie
         if (mIdentityActivitiesAbstract) {
             disconnect(mIdentityActivitiesAbstract, &IdentityActivitiesAbstract::activitiesChanged, this, &IdentityTreeSortProxyModel::slotInvalidateFilter);
         }
-#if QT_VERSION >= QT_VERSION_CHECK(6, 10, 0)
         beginFilterChange();
-#endif
         mIdentityActivitiesAbstract = newIdentityActivitiesAbstract;
-#if QT_VERSION >= QT_VERSION_CHECK(6, 10, 0)
         endFilterChange(QSortFilterProxyModel::Direction::Rows);
-#else
-        invalidateFilter();
-#endif
         if (mIdentityActivitiesAbstract) {
             connect(mIdentityActivitiesAbstract, &IdentityActivitiesAbstract::activitiesChanged, this, &IdentityTreeSortProxyModel::slotInvalidateFilter);
         }
@@ -75,12 +63,8 @@ void IdentityTreeSortProxyModel::setIdentityActivitiesAbstract(IdentityActivitie
 
 void IdentityTreeSortProxyModel::slotInvalidateFilter()
 {
-#if QT_VERSION >= QT_VERSION_CHECK(6, 10, 0)
     beginFilterChange();
     endFilterChange(QSortFilterProxyModel::Direction::Rows);
-#else
-    invalidateFilter();
-#endif
 }
 
 #include "moc_identitytreesortproxymodel.cpp"
