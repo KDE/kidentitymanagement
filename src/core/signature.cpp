@@ -305,7 +305,7 @@ static const char sigTypeKey[] = "Signature Type";
 static const char sigTypeInlineValue[] = "inline";
 static const char sigTypeFileValue[] = "file";
 static const char sigTypeCommandValue[] = "command";
-static const char sigTypeDisabledValue[] = "disabled";
+static constexpr auto sigTypeDisabledValue = "disabled"_L1;
 static const char sigTextKey[] = "Inline Signature";
 static const char sigFileKey[] = "Signature File";
 static const char sigCommandKey[] = "Signature Command";
@@ -325,7 +325,7 @@ void Signature::readConfig(const KConfigGroup &config)
     } else if (sigType == QLatin1StringView(sigTypeCommandValue)) {
         d->type = FromCommand;
         d->path = config.readPathEntry(sigCommandKey, QString());
-    } else if (sigType == QLatin1StringView(sigTypeDisabledValue)) {
+    } else if (sigType == sigTypeDisabledValue) {
         d->enabled = false;
     }
     if (d->type != Disabled) {
