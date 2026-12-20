@@ -177,8 +177,15 @@ bool IdentityTreeModel::setData(const QModelIndex &modelIndex, const QVariant &v
     auto &identity = mIdentityManager->modifyIdentityForUoid(mIdentitiesUoid[idx]);
     switch (static_cast<IdentityRoles>(modelIndex.column())) {
     case IdentityNameRole: {
+        const QString name = value.toString().trimmed();
+        if (name == identity.identityName()) {
+            return true;
+        }
+        if (name.isEmpty() || !mIdentityManager->isUnique(name)) {
+            return false;
+        }
         const QModelIndex newIndex = index(modelIndex.row(), IdentityNameRole);
-        identity.setIdentityName(value.toString());
+        identity.setIdentityName(name);
         mIdentityManager->saveIdentity(identity);
         Q_EMIT dataChanged(newIndex, newIndex);
         return true;

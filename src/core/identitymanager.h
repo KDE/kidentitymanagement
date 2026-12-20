@@ -176,6 +176,13 @@ public:
      */
     bool removeIdentity(const QString &identityName);
 
+    /*! Removes the identity with unique object identifier \a uoid.
+        Call commit() to make the change permanent.
+        \return false if the identity was not found or is the last identity.
+        \since 6.10
+    */
+    bool removeIdentityForUoid(uint uoid);
+
     /*! Removes the identity with name \a identityName
      * Will return false if the identity is not found, true otherwise.
      *

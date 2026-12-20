@@ -18,6 +18,8 @@ private Q_SLOTS:
     void testModelCount();
     void testModelData();
     void testEmailFromUoid();
+    void testInlineRename();
+    void testRemoveIdentityForUoid();
 
 private:
     uint pretestIdentityCount = 0;

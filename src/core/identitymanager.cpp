@@ -29,6 +29,8 @@ using namespace Qt::Literals::StringLiterals;
 
 #include <QRegularExpression>
 
+#include <algorithm>
+
 #include "identitymanageradaptor.h"
 
 namespace KIdentityManagementCore
@@ -625,38 +627,42 @@ bool IdentityManager::setAsDefault(uint uoid)
     return true;
 }
 
+template<typename Predicate>
+static bool removeIdentityIf(QList<Identity> &identities, Predicate matches)
+{
+    const auto it = std::find_if(identities.begin(), identities.end(), matches);
+    if (it == identities.end()) {
+        return false;
+    }
+
+    const bool removedWasDefault = it->isDefault();
+    identities.erase(it);
+    if (removedWasDefault && !identities.isEmpty()) {
+        identities.first().setIsDefault(true);
+    }
+    return true;
+}
+
 bool IdentityManager::removeIdentity(const QString &name)
+{
+    return d->shadowIdentities.size() > 1 && removeIdentityForced(name);
+}
+
+bool IdentityManager::removeIdentityForUoid(uint uoid)
 {
     if (d->shadowIdentities.size() <= 1) {
         return false;
     }
-
-    for (Iterator it = modifyBegin(); it != modifyEnd(); ++it) {
-        if ((*it).identityName() == name) {
-            bool removedWasDefault = (*it).isDefault();
-            d->shadowIdentities.erase(it);
-            if (removedWasDefault && !d->shadowIdentities.isEmpty()) {
-                d->shadowIdentities.first().setIsDefault(true);
-            }
-            return true;
-        }
-    }
-    return false;
+    return removeIdentityIf(d->shadowIdentities, [uoid](const Identity &identity) {
+        return identity.uoid() == uoid;
+    });
 }
 
 bool IdentityManager::removeIdentityForced(const QString &name)
 {
-    for (Iterator it = modifyBegin(); it != modifyEnd(); ++it) {
-        if ((*it).identityName() == name) {
-            bool removedWasDefault = (*it).isDefault();
-            d->shadowIdentities.erase(it);
-            if (removedWasDefault && !d->shadowIdentities.isEmpty()) {
-                d->shadowIdentities.first().setIsDefault(true);
-            }
-            return true;
-        }
-    }
-    return false;
+    return removeIdentityIf(d->shadowIdentities, [&name](const Identity &identity) {
+        return identity.identityName() == name;
+    });
 }
 
 Identity &IdentityManager::newFromScratch(const QString &name)
