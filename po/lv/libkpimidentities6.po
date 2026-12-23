@@ -5,13 +5,14 @@
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2007, 2008.
 # Maris Nartiss <maris.kde@gmail.com>, 2008.
 # SPDX-FileCopyrightText: 2024, 2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: libkpimidentities\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-20 21:17+0000\n"
-"PO-Revision-Date: 2026-08-12 10:03+0300\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:40+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -25,7 +26,7 @@ msgstr ""
 #, kde-format
 msgctxt "use default address from control center"
 msgid "Default"
-msgstr "Noklusētā"
+msgstr "Noklusējuma"
 
 #: core/identitymanager.cpp:192
 #, kde-format
@@ -55,7 +56,7 @@ msgstr " — "
 #, kde-format
 msgctxt "Default identity"
 msgid " (default)"
-msgstr " (noklusētā)"
+msgstr " (noklusējums)"
 
 #: core/identitytreemodel.cpp:140
 #, kde-format
@@ -97,7 +98,7 @@ msgstr "E-pasta adrese"
 #: quick/qml/BasicIdentityEditorCard.qml:66
 #, kde-format
 msgid "E-mail aliases"
-msgstr "E-pasta aizstājvārds"
+msgstr "E-pasta aizstājvārdi"
 
 #: quick/qml/BasicIdentityEditorCard.qml:102
 #, kde-format
@@ -149,7 +150,7 @@ msgstr "S/MIME parakstīšanas atslēga"
 #, kde-format
 msgctxt "@label"
 msgid "Use same S/MIME key for encryption and signing"
-msgstr "Šifrēšanai un parakstīšanai izmantot vienu to pašu S/MIME atslēgu"
+msgstr "Šifrēšanai un parakstīšanai izmantot vienu un to pašu S/MIME atslēgu"
 
 #: quick/qml/CryptographyEditorCard.qml:166
 #, kde-format
@@ -188,12 +189,10 @@ msgid "Cryptography"
 msgstr "Kriptogrāfija"
 
 #: quick/qml/IdentityEditorPage.qml:83
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "&Enable signature"
+#, kde-format
 msgctxt "@title:group"
 msgid "Signature"
-msgstr "&Ieslēgt parakstu"
+msgstr "Paraksts"
 
 #: quick/qml/IdentityEditorPage.qml:104 quick/qml/IdentityEditorPage.qml:133
 #, kde-format
@@ -226,20 +225,16 @@ msgid "Cancel"
 msgstr "Atcelt"
 
 #: quick/qml/SignatureEditorCard.qml:19
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "&Enable signature"
+#, kde-format
 msgctxt "@option:check"
 msgid "Enable signature"
-msgstr "&Ieslēgt parakstu"
+msgstr "Ieslēgt parakstu"
 
 #: quick/qml/SignatureEditorCard.qml:26
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Obtain signature &text from:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Signature text"
-msgstr "Iegūt paraksta &tekstu no:"
+msgstr "Paraksta teksts"
 
 #~ msgctxt "@option:check"
 #~ msgid "&Enable signature"
